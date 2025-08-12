@@ -1,30 +1,38 @@
 # 🕵️ Online Crime Reporting System
 
-A web-based PHP & MySQL application that enables users to file complaints online, allows police to manage and update complaint status, and provides administrators with full control and monitoring capabilities.
+A secure, role-based web application built with **PHP** and **MySQL** to streamline the process of lodging, tracking, and managing crime complaints online. It provides dedicated dashboards for **Users**, **Police Officers**, and **Administrators** with a responsive **Bootstrap 5** interface.
 
-## 🔧 Features
+---
+
+## ✨ Features
 
 ### 👤 User
-- Register and log in
-- File a new complaint with optional PDF upload
-- Track the status of filed complaints
+- **Register & Login** to the system
+- **File a New Complaint** with optional PDF attachment
+- **Track Complaint Status** in real time
 
 ### 👮 Police
-- View complaints assigned to their station
-- Update status: Pending, In Progress, Resolved
-- View complaint details and submitted documents
+- **View Assigned Complaints** for their station
+- **Update Complaint Status**: Pending, In Progress, Resolved
+- **Access Complaint Details** with attached files
 
 ### 👑 Admin
-- Dashboard overview of all complaints
-- Manage all users and complaints
-- Access to complaint PDF and FIR documents
+- **Dashboard Overview** of all system activities
+- **Manage Users** (Add, Edit, Delete)
+- **Manage Complaints** (View, Update, Delete)
+- **Access All Submitted Documents**
+
+---
 
 ## 🛠️ Tech Stack
 
-- **Backend**: PHP (Procedural)
-- **Frontend**: HTML5, CSS3, Bootstrap 5
-- **Database**: MySQL
-- **Version Control**: Git & GitHub
+- **Backend:** PHP (Procedural)
+- **Frontend:** HTML5, CSS3, Bootstrap 5
+- **Database:** MySQL
+- **Version Control:** Git & GitHub
+- **Server Environment:** XAMPP / Apache
 
-## 📁 Project Structure
+---
+
+## 📂 Project Structure
 
